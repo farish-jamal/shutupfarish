@@ -1,0 +1,257 @@
+{
+    "profile": {
+        "name": "Farish Jamal",
+        "title": "Full Stack Engineer",
+        "bio": "Full Stack Engineer specializing in backend-heavy systems and scalable web applications. Experienced with Node.js, Express, MongoDB, React, and Next.js. I enjoy building real-world products like chat applications, e-commerce platforms, automation systems, and RAG-based AI tools. Currently pursuing B.Tech in Information Technology.",
+        "avatar": "/download.jpg",
+        "github": "farish-jamal",
+        "socialLinks": {
+            "twitter": "https://twitter.com/shutupfarish",
+            "linkedin": "https://linkedin.com/in/farish-jamal",
+            "github": "https://github.com/farish-jamal",
+            "email": "mailto:farishjamal.dev@gmail.com",
+            "calcom": "farish-jamal"
+        }
+    },
+    "experience": [
+        {
+            "company": "Najcode Private Limited",
+            "logo": "https://media.licdn.com/dms/image/v2/D5603AQHJfY_UOndKSg/profile-displayphoto-scale_400_400/B56ZvaTwMbIQAg-/0/1768894170585?e=1771459200&v=beta&t=QUglpZqkVF5LOMVoSiQlagCgpNKKc69MBWXPBG_eMx4",
+            "role": "Full Stack Engineer Intern",
+            "type": "Working",
+            "location": "Remote",
+            "startDate": "Apr, 2025",
+            "endDate": "Present",
+            "description": [
+                "Scaled backend systems with Express.js, MongoDB, and Redis (40% faster APIs).",
+                "Built clean, scalable REST APIs with validation and caching.",
+                "Worked on production grade systems including chat, notifications, and automation flows",
+                "Integrated OpenAI and Gemini for AI-driven automation (~70% effort reduced)."
+            ]
+        },
+        {
+            "company": "Sewzee",
+            "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHrnT_eenl6jA/company-logo_200_200/company-logo_200_200/0/1688810398528/sewzee_logo?e=1771459200&v=beta&t=AjA5jJuTLeUGeZKJyUsgbo29l0me0KFD2KLaM3umku4",
+            "role": "Full Stack Developer",
+            "type": "Independent",
+            "location": "Remote",
+            "startDate": "Mar, 2024",
+            "endDate": "Mar, 2025",
+            "description": [
+                "Built scalable Node.js and Express backends with secure JWT authentication.",
+                "Implemented RBAC and secured APIs for admin and seller dashboards.",
+                "Designed optimized MongoDB schemas using Mongoose for efficient data handling.",
+                "Collaborated with cross-functional teams to deliver end-to-end backend features."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "title": "PetCaart",
+            "description": "Full-featured e-commerce platform for pet products.",
+            "details": [
+                "Built a scalable e-commerce platform supporting multiple pet product categories.",
+                "Implemented secure authentication, cart management, and order processing workflows.",
+                "Integrated payment gateways, logistics services, and media storage solutions."
+            ],
+            "image": "/pet.png",
+            "technologies": [
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Mongoose",
+                "React.js",
+                "Next.js",
+                "JWT",
+                "S3",
+                "Docker",
+                "Redis",
+                "Shiprocket",
+                "Razorpay",
+                "Tailwind CSS",
+                "React Query",
+                "Redux Toolkit",
+                "JavaScript"
+            ],
+            "link": "https://www.petcaart.com/"
+        },
+        {
+            "title": "OpenSphere",
+            "description": "A front-end solution for legal documents leveraging AI for content generation.",
+            "details": [
+                "Developed an AI-assisted interface for generating and managing legal documents.",
+                "Enabled dynamic form-driven document creation with structured legal templates.",
+                "Integrated AI services to improve drafting speed and consistency."
+            ],
+            "image": "/opensphare.png",
+            "technologies": [
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "React.js",
+                "Docker",
+                "Gemini AI",
+                "TypeScript",
+                "DOM",
+                "TipTap Editor",
+                "Tailwind CSS",
+                "Next.js"
+            ],
+            "link": "https://github.com/farish-jamal/OpenSphere"
+        },
+        {
+            "title": "Outbox",
+            "description": "Real-time multi-IMAP email aggregator with AI-powered categorization and automation.",
+            "details": [
+                "Built a system to aggregate multiple IMAP inboxes in real time.",
+                "Implemented Elasticsearch for fast and advanced email search capabilities.",
+                "Used AI models to auto-categorize and prioritize incoming emails.",
+                "Enabled Slack and webhook-based automation for workflow notifications."
+            ],
+            "image": "/outbox.png",
+            "technologies": [
+                "Node.js",
+                "React.js",
+                "IMAP",
+                "Elasticsearch",
+                "Redis",
+                "Groq AI & Gemini AI",
+                "Webhooks",
+                "Vector Embeddings",
+                "Docker",
+                "React.js",
+                "TypeScript",
+                "Tailwind CSS"
+            ],
+            "link": "https://github.com/farish-jamal/outbox/"
+        },
+        {
+            "title": "Cove",
+            "description": "A privacy-first chat platform for Gen Z with AI integrations.",
+            "details": [
+                "Designed a real-time chat platform focused on privacy and minimal data retention.",
+                "Implemented one-to-one and group messaging with modern UI patterns.",
+                "Integrated AI features for smart replies and message insights.",
+                "Focused on performance, scalability, and user-first communication design."
+            ],
+            "image": "/cove.png",
+            "technologies": [
+                "Node.js",
+                "React.js",
+                "WebSockets",
+                "MongoDB",
+                "Encryption",
+                "Cloudniary",
+                "Multer",
+                "MongoDB",
+                "Socket.io",
+                "JWT",
+                "React Paper",
+                "React Native",
+                "Redux Toolkit",
+                "Tailwind CSS"
+            ],
+            "link": "https://github.com/ragOP/Cove-BE"
+        },
+        {
+            "title": "AI Fitness Coach App",
+            "description": "An AI-powered platform for fitness coaching and workout planning.",
+            "details": [
+                "Built an AI-driven fitness platform for personalized workout planning.",
+                "Generated custom routines based on user goals and activity history.",
+                "Integrated AI models to provide coaching suggestions and progress insights.",
+                "Designed dashboards for tracking workouts, metrics, and consistency."
+            ],
+            "image": "/fitness.png",
+            "technologies": [
+                "Next.js 16",
+                "TypeScript",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Mongoose",
+                "Google Gemini API",
+                "ElevenLabs",
+                "Tailwind CSS",
+                "Framer Motion",
+                "jsPDF",
+                "React Markdown"
+            ],
+            "link": "https://github.com/farish-jamal/AI-fitness"
+        },
+        {
+            "title": "Adsonway",
+            "description": "A marketplace for buying and selling advertising accounts.",
+            "details": [
+                "Developed a secure marketplace for trading verified advertising accounts.",
+                "Implemented user verification, listing management, and deal workflows.",
+                "Integrated messaging and negotiation features between buyers and sellers.",
+                "Focused on trust, transparency, and fraud prevention mechanisms."
+            ],
+            "image": "/ads.png",
+            "technologies": [
+                "Node.js",
+                "React.js",
+                "MongoDB",
+                "JWT",
+                "Razorpay",
+                "S3",
+                "Swagger",
+                "Next.js",
+                "Tailwind CSS"
+            ],
+            "link": "https://github.com/Najcode-Private-Limited/adsonway-be"
+        },
+        {
+            "title": "Horoscope AI",
+            "description": "AI-powered horoscope automation and delivery system.",
+            "details": [
+                "Automated horoscope generation using AI-driven content pipelines.",
+                "Scheduled daily and weekly horoscope content delivery workflows.",
+                "Enabled personalization based on zodiac signs and user preferences.",
+                "Designed APIs for seamless integration with client applications."
+            ],
+            "image": "/horo.png",
+            "technologies": [
+                "Open AI",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "TypeScript",
+                "MongoDB",
+                "BullMQ",
+                "Upstash Redis",
+                "OpenAI / Gemini",
+                "html-pdf-node",
+                "Cloudinary",
+                "WhatsApp API",
+                "Nodemailer"
+            ],
+            "link": "https://github.com/ragOP/automation-flow"
+        },
+        {
+            "title": "AAA - Customer Facing App",
+            "description": "Service application for engineers and customers of AAA Switchgear.",
+            "details": [
+                "Built a service management app for customers and field engineers.",
+                "Enabled ticket creation, service tracking, and issue resolution workflows.",
+                "Provided role-based access for engineers, admins, and customers.",
+                "Integrated AI assistance for faster diagnostics and service insights."
+            ],
+            "image": "/aaa.png",
+            "technologies": [
+                "Node.js",
+                "React.js",
+                "MongoDB",
+                "React Native",
+                "Redux Toolkit",
+                "React Paper"
+            ],
+            "link": "https://play.google.com/store/apps/details?id=com.aaaserviceApp&hl=en_IN"
+        }
+    ],
+    "quote": {
+        "text": "Then which of the favors of your Lord will ye deny?",
+        "author": "Surah Ar-Rahman"
+    }
+}
